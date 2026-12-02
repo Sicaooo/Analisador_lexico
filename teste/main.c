@@ -112,7 +112,7 @@ bool validar_linha(const char* buffer_arquivo) {
 	int contador_linhas = 1;
 
 	while (buffer_arquivo[pos_quebra_linha]) {
-		if (buffer_arquivo[pos_quebra_linha - 1] != ';' && buffer_arquivo[pos_quebra_linha - 1] != '{' && buffer_arquivo[pos_quebra_linha - 1] != '}') {
+		if (buffer_arquivo[pos_quebra_linha - 1] != ';' && buffer_arquivo[pos_quebra_linha - 1] != '{' && buffer_arquivo[pos_quebra_linha - 1] != '}' && buffer_arquivo[pos_quebra_linha - 1] != '\n') {
 			printf("Problema de terminacao na linha %d\n", contador_linhas);
 			return false;
 		}

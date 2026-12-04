@@ -201,6 +201,7 @@ void tokenizar(struct no_tokens** inicio, const char* elemento, const char* PALA
 				buffer_elemento[idx++] = *cur_char++;
 			}
 
+			buffer_elemento[idx] = '\0';
 			if (!token_atual) token_atual = (in(buffer_elemento, PALAVRAS_CHAVE, tam_palavras_chave, tam_elem_palavras_chave)) ? PALAVRA_CHAVE : IDENTIFICADOR;
 		}
 

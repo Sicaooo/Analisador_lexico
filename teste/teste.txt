@@ -1,5 +1,9 @@
-let var1 = 0;
+class oii(){
+	int a;
+	int b;
+	booleano c;
 
-if (var1 == 0) {
-	return "teste testando";
+	method void metodo_oii(int texte){
+		char tchau;
+	}
 }
